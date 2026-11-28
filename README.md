@@ -1,0 +1,2 @@
+# Muzammil XD Dark Portal
+Static fictional UI simulator. No external services, password retrieval or OTP access. Login is client-side demonstration only; credentials are visible in source and must not be reused for real accounts. Sign-up is a placeholder. Upload index.html to a GitHub repository, import it in Vercel, select Other framework preset, leave build command empty and deploy. No dependencies.
